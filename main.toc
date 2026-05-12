@@ -2,10 +2,13 @@
 \contentsline {section}{\numberline {2}Présentation de l'entreprise}{3}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Le groupe Carrefour}{3}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Carrefour Banque~: quand la grande distribution fait de la finance}{3}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Le DataLab SFA~: là où j'ai travaillé}{3}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.3}Le DataLab SFA~: là où j'ai travaillé}{4}{subsection.2.3}%
 \contentsline {subsection}{\numberline {2.4}Cas d'usage déjà industrialisés}{4}{subsection.2.4}%
 \contentsline {subsection}{\numberline {2.5}L'équipe et mon quotidien}{5}{subsection.2.5}%
-\contentsline {section}{\numberline {3}Sujet}{5}{section.3}%
-\contentsline {section}{\numberline {4}travaux}{5}{section.4}%
-\contentsline {section}{\numberline {5}bilan}{5}{section.5}%
-\contentsline {section}{\numberline {6}Conclusion}{5}{section.6}%
+\contentsline {section}{\numberline {3}Prise en main et environnement de travail}{5}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Découverte de l'équipe et des missions}{5}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Le Livre Blanc~: la bible du DataLab}{5}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Un environnement technique structuré}{6}{subsection.3.3}%
+\contentsline {section}{\numberline {4}travaux}{6}{section.4}%
+\contentsline {section}{\numberline {5}bilan}{6}{section.5}%
+\contentsline {section}{\numberline {6}Conclusion}{6}{section.6}%
