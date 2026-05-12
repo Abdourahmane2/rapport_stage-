@@ -1,0 +1,121 @@
+\documentclass[12pt]{extarticle}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage[top=2cm, bottom=2cm, left=2.5cm, right=2.5cm]{geometry}
+\usepackage{xcolor}
+\usepackage{lmodern}
+\usepackage{setspace}
+\usepackage{tcolorbox} 
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{fontawesome5}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+
+
+% Couleur personnalisée (bleu)
+\definecolor{myblue}{RGB}{0, 102, 204}
+
+\begin{document}
+
+% Logos dans un rectangle en haut de page
+\vspace*{-1.5cm}
+\begin{tcolorbox}[colframe=myblue, colback=white, boxrule=1pt, arc=4pt, width=\textwidth, left=0pt, right=0pt, top=2pt, bottom=2pt]
+    \begin{minipage}{0.20\textwidth}
+        \includegraphics[width=\textwidth]{images/icom.jpg}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.6\textwidth}
+        \centering
+        {\large\bfseries Université Lumière Lyon 2}\\[0.3em]
+        {\normalsize\bfseries UFR ICOM – Master Informatique}\\[0.3em]
+        {\small Master statitique  informatique pour la science des données (SISE)}
+    \end{minipage}
+    \hfill  
+    \begin{minipage}{0.18\textwidth}
+        \includegraphics[width=\textwidth]{images/carrefour.png} 
+    \end{minipage}
+\end{tcolorbox}  
+
+\vspace{1cm}
+
+% Titre principal
+\begin{center}
+    {\fontsize{38}{44}\selectfont\bfseries Rapport de Stage}\\[1em]
+    \color{myblue}\rule{0.6\textwidth}{3pt}
+\end{center}
+
+\vspace{1cm} 
+
+\begin{center}  
+    {\fontsize{24}{24}\selectfont\bfseries  titre }\\[1em]
+\end{center}
+
+\vspace{1cm} 
+
+% Étudiant et infos stage
+\begin{center}
+    {\fontsize{20}{24}\selectfont Abdourahmane Timera}\\[1em]
+    {\fontsize{16}{20}\selectfont
+        Stage effectué à \\
+        \textbf{Carrefour Banque } \\[0.8em]
+        Du 09/03/2026 au 07/08/2026\\[0.8em]
+        Année universitaire 2025–2026
+    }
+\end{center}   
+
+\vspace{1.5cm}    
+
+% Encadrants
+\begin{tcolorbox}[colframe=myblue, colback=white, boxrule=0.8pt, arc=4pt, width=0.9\textwidth, left=0.5cm, right=0.5cm]
+    \begin{minipage}{0.45\textwidth}
+        \raggedright
+        \textbf{Tuteur en entreprise :}\\
+        Ninon Quesnel\\
+        
+    \end{minipage}  
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \raggedleft  
+        \textbf{Encadrant pédagogique :}\\
+        Ricco Rakotomalala\\
+
+    \end{minipage}
+\end{tcolorbox}
+
+\vfill
+
+\newpage
+
+% Table des matières
+\begin{center}
+    \color{myblue}\rule{0.6\textwidth}{3pt}\\[1em]
+    {\fontsize{18}{22}\selectfont\bfseries Table des Matières}\\[1em]
+    \color{myblue}\rule{0.6\textwidth}{1pt}
+\end{center}
+
+\renewcommand{\contentsname}{Sommaire} 
+
+\tableofcontents   
+
+
+
+
+\vspace{1cm}
+\input{chapters/introduction}
+\input{chapters/entreprise}
+\input{chapters/sujet}
+\input{chapters/travaux}
+\input{chapters/bilan}
+\input{chapters/conclusion}   
+\newpage       
+
+\end{document}             
+
+
+

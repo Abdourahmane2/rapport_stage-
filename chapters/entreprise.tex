@@ -1,0 +1,127 @@
+\section{Présentation de l'entreprise}
+\label{sec:entreprise}
+
+\subsection{Le groupe Carrefour}
+
+Avant de parler de mon stage à proprement parler, il me semble important
+de replacer Carrefour Banque dans son contexte. Le groupe Carrefour, fondé
+en 1959, est aujourd'hui l'un des leaders mondiaux de la grande distribution,
+présent dans plus de 30 pays avec plus de 320~000 collaborateurs et un
+chiffre d'affaires de 94,5 milliards d'euros en 2023. C'est un groupe
+d'envergure internationale, mais dont l'activité reste très ancrée dans
+le quotidien des gens~: les courses, la consommation, la fidélité client.
+
+Ce qui m'a frappé en arrivant, c'est à quel point le groupe a engagé une
+transformation numérique ambitieuse ces dernières années, en plaçant la
+donnée au centre de sa stratégie~--- et pas uniquement pour ses supermarchés.
+
+\subsection{Carrefour Banque~: quand la grande distribution fait de la finance}
+
+Carrefour Banque est la filiale financière du groupe, et son positionnement
+est assez singulier~: elle se situe exactement à l'intersection entre la
+grande distribution et les services bancaires. Concrètement, elle propose
+des cartes de crédit, des prêts personnels et des produits d'assurance,
+principalement à destination des clients fidèles du groupe.
+
+Ce qui rend cette structure particulièrement intéressante d'un point de
+vue data, c'est l'accès privilégié qu'elle a aux données de consommation
+retail de millions de clients. Contrairement à une banque traditionnelle
+qui ne voit que les flux financiers, Carrefour Banque peut croiser ces
+informations avec les habitudes d'achat en magasin. C'est un avantage
+concurrentiel réel~--- et c'est précisément ce que l'équipe data cherche
+à exploiter au quotidien.
+
+\subsection{Le DataLab SFA~: là où j'ai travaillé}
+
+C'est dans ce contexte qu'a été créé, en 2019, le \textbf{DataLab SFA},
+à l'initiative de David Saada. L'objectif de départ était clair~: développer
+des cas d'usage data et unifier la stratégie analytique pour l'ensemble du
+pôle Services Financiers et Services Marchands de Carrefour. Aujourd'hui,
+l'équipe est composée de quatre Data Scientists et continue de grandir.
+
+L'idée derrière tout ça est assez simple~: les institutions financières
+disposent de données depuis longtemps, mais toutes ne les exploitent pas
+avec les mêmes outils. Certaines s'appuient encore sur des approches
+classiques, tandis que d'autres~--- notamment les \textit{fintechs}~--- ont
+intégré le machine learning au coeur de leur gestion du risque et de leur
+acquisition client. Carrefour a voulu prendre ce virage, et c'est ce que
+le DataLab incarne concrètement.
+
+Le Lab s'articule autour de quatre grands champs d'application~:
+
+\begin{itemize}
+    \item \textbf{La modélisation et le scoring}~: construction de modèles
+    de machine learning pour évaluer le risque de défaut, l'appétence à un
+    produit ou le risque de montée en recouvrement~;
+
+    \item \textbf{La data visualisation}~: développement de dashboards
+    interactifs pour les équipes métier (marketing, finance\ldots),
+    notamment via des applications web développées en R Shiny~;
+
+    \item \textbf{Le traitement du langage naturel (NLP)}~: analyse de
+    sentiments, construction de chatbots, exploitation de retours clients
+    textuels~;
+
+    \item \textbf{La reconnaissance automatique de caractères}~: extraction
+    de données sur des scans de factures ou de pièces d'identité, reposant
+    sur des algorithmes de deep learning.
+\end{itemize}
+
+Au-delà des projets techniques, le DataLab anime également une communauté
+data au sein du groupe Carrefour et de ses partenaires. L'idée est de
+partager les connaissances entre les différents acteurs data pour progresser
+de façon plus uniforme. Des outils de vulgarisation ont aussi été développés
+en ce sens~--- comme l'application \textit{DataHub}~--- pour permettre à des
+collaborateurs non techniques de mieux comprendre les enjeux et les méthodes
+de la data science.
+
+C'est dans cette équipe que j'ai effectué mon stage, et j'ai trouvé
+l'environnement vraiment stimulant~: les sujets sont concrets, les données
+réelles~--- parfois très imparfaites~--- et les résultats ont un impact
+direct sur des décisions métier.
+
+\subsection{Cas d'usage déjà industrialisés}
+
+Pour mieux comprendre le contexte dans lequel j'ai travaillé, il me semble
+utile de mentionner deux projets que le DataLab a déjà mis en production
+avant mon arrivée, et qui illustrent bien la nature des problématiques
+traitées.
+
+Le premier est un \textbf{score d'octroi de prêt personnel}. Une partie
+importante de l'activité de Carrefour Banque repose sur des prêts d'un
+montant moyen de 10~000 à 20~000 euros. Comme dans toute banque, le risque
+de défaut est central~: un client peut ne pas rembourser. Le DataLab a
+construit un modèle de classification binaire permettant, à partir du profil
+historique des clients, de prédire la probabilité qu'un demandeur fasse
+défaut. Ce score est directement intégré dans le processus d'octroi.
+
+Le second est un \textbf{score d'appétence au Financement Express},
+développé avec l'équipe Marketing. Le Financement Express correspond à
+des prêts de montant moyen (entre 500 et 3~000 euros), sans justification
+d'usage. Pour cibler les campagnes marketing plus efficacement, le DataLab
+a mis au point un modèle capable de prédire quels clients seraient
+susceptibles d'être intéressés par cette offre.
+
+Ces deux exemples m'ont aidé à comprendre rapidement les enjeux métier
+derrière les modèles que j'allais être amené à développer~: ici, un
+algorithme n'est jamais une fin en soi, c'est un outil au service d'une
+décision opérationnelle.
+
+\subsection{L'équipe et mon quotidien}
+
+Au quotidien, j'ai évolué dans une petite équipe soudée de Data Scientists.
+Ce qui m'a plu, c'est que les profils sont complémentaires et que les
+responsabilités sont rapidement confiées~: on n'est pas là pour faire du
+reporting, mais pour construire des choses qui servent vraiment.
+
+La frontière entre les rôles est assez perméable, et la tendance est
+d'aller vers des profils polyvalents, capables d'intervenir autant sur
+la modélisation que sur la mise en production ou la communication des
+résultats aux équipes métier.
+
+C'est exactement le type d'environnement dans lequel je voulais me
+confronter pour ce stage de fin de Master~: technique, en mouvement,
+et avec de vraies responsabilités dès le départ. 
+
+
+
