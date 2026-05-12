@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.5.4)  12 MAY 2026 11:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.5.4)  12 MAY 2026 11:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -581,15 +581,15 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 955052E11838D524743ED1F2021EEE71;1851.
  ) 
 Here is how much of TeX's memory you used:
- 24942 strings out of 467871
- 503380 string characters out of 5417409
- 861528 words of memory out of 5000000
- 53424 multiletter control sequences out of 15000+600000
+ 24941 strings out of 467871
+ 503366 string characters out of 5417409
+ 861497 words of memory out of 5000000
+ 53423 multiletter control sequences out of 15000+600000
  687928 words of font info for 68 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  98i,8n,108p,496b,591s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/timeraa/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/timeraa/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/timeraa/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/timeraa/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr17.pfb><C:/Users/timeraa/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri12.pfb>
-Output written on main.pdf (5 pages, 430914 bytes).
+Output written on main.pdf (5 pages, 430924 bytes).
 PDF statistics:
  124 PDF objects out of 1000 (max. 8388607)
  18 named destinations out of 1000 (max. 500000)
